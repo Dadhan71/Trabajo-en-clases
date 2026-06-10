@@ -1,0 +1,102 @@
+2026-06-10 14:28:18,484 [INFO] ======== INICIO DEL PIPELINE ========
+2026-06-10 14:28:18,485 [INFO] 
+============================================================
+2026-06-10 14:28:18,485 [INFO] EJECUCIÓN: Dataset completo
+2026-06-10 14:28:18,485 [INFO] ============================================================
+2026-06-10 14:28:18,485 [INFO] Ingesta iniciada — origen: c:/Users/VI-Alumno/Downloads/tareas/abandono_escolar_dataset.csv
+2026-06-10 14:28:18,489 [INFO] Respaldo guardado en: data/raw/abandono_escolar_backup.csv
+2026-06-10 14:28:18,491 [INFO] Filas cargadas: 400 | Columnas: ['id', 'promedio_notas', 'asistencia_porcentaje', 'ingreso_familiar', 'beca', 'actividades_extracurriculares', 'horas_tarea', 'materias_reprobadas', 'apoyo_sociofamiliar', 'abandono']
+2026-06-10 14:28:18,494 [INFO] Nulos por columna:
+id                               0
+promedio_notas                   0
+asistencia_porcentaje            0
+ingreso_familiar                 0
+beca                             0
+actividades_extracurriculares    0
+horas_tarea                      0
+materias_reprobadas              0
+apoyo_sociofamiliar              0
+abandono                         0
+2026-06-10 14:28:18,495 [INFO] Filas duplicadas: 0
+2026-06-10 14:28:18,497 [INFO] Shape inicial: (400, 10)
+2026-06-10 14:28:18,498 [INFO] Nulos por columna:
+id                               0
+promedio_notas                   0
+asistencia_porcentaje            0
+ingreso_familiar                 0
+beca                             0
+actividades_extracurriculares    0
+horas_tarea                      0
+materias_reprobadas              0
+apoyo_sociofamiliar              0
+abandono                         0
+2026-06-10 14:28:18,499 [INFO] Filas duplicadas: 0
+2026-06-10 14:28:18,500 [INFO] id (str) — eliminadas 0 filas nulas/inválidas
+2026-06-10 14:28:18,501 [INFO] promedio_notas (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:28:18,502 [INFO] asistencia_porcentaje (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:28:18,503 [INFO] ingreso_familiar (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:28:18,503 [INFO] beca (str) — imputadas 0 filas con la moda
+2026-06-10 14:28:18,504 [INFO] actividades_extracurriculares (numeric) — imputadas 0 filas con la moda
+2026-06-10 14:28:18,505 [INFO] horas_tarea (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:28:18,506 [INFO] materias_reprobadas (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:28:18,506 [INFO] apoyo_sociofamiliar (str) — imputadas 0 filas con la moda
+2026-06-10 14:28:18,508 [INFO] abandono (numeric) — eliminadas 0 filas nulas/inválidas
+2026-06-10 14:28:18,508 [INFO] duplicados — eliminadas 0 filas por clave(s) ['id']
+2026-06-10 14:28:18,508 [INFO] Shape final: (400, 10)
+2026-06-10 14:28:18,512 [INFO] Semántica 1 — promedio_notas fuera de rango: 0 registros
+2026-06-10 14:28:18,513 [INFO] Semántica 2 — asistencia_porcentaje fuera de rango: 0 registros
+2026-06-10 14:28:18,514 [INFO] Semántica 3 — ingreso_familiar negativo: 0 registros
+2026-06-10 14:28:18,515 [INFO] Semántica 4 — beca no reconocida: 0 registros
+2026-06-10 14:28:18,515 [INFO] Semántica 5 — actividades no reconocidas: 0 registros
+2026-06-10 14:28:18,516 [INFO] Semántica 6 — horas_tarea negativa: 0 registros
+2026-06-10 14:28:18,516 [INFO] Semántica 7 — materias_reprobadas negativa: 0 registros
+2026-06-10 14:28:18,517 [INFO] Semántica 8 — apoyo_sociofamiliar no reconocido: 0 registros
+2026-06-10 14:28:18,517 [INFO] Semántica 9 — abandono no reconocido: 0 registros
+2026-06-10 14:28:18,518 [INFO] Registros válidos:  400
+2026-06-10 14:28:18,518 [INFO] Registros erróneos: 0
+2026-06-10 14:28:18,520 [INFO] Válidos: 400 | Erróneos: 0
+2026-06-10 14:28:18,533 [INFO]   Variables predictoras: ['promedio_notas', 'asistencia_porcentaje', 'ingreso_familiar', 'beca', 'actividades_extracurriculares', 'horas_tarea', 'materias_reprobadas', 'apoyo_sociofamiliar_bajo', 'apoyo_sociofamiliar_medio']
+2026-06-10 14:28:18,550 [INFO] 
+============================================================
+2026-06-10 14:28:18,551 [INFO] EJECUCIÓN: Dataset 50%
+2026-06-10 14:28:18,551 [INFO] ============================================================
+2026-06-10 14:28:18,551 [INFO] [Ingesta] omitida — usando DataFrame externo (200 filas)
+2026-06-10 14:28:18,552 [INFO] Shape inicial: (200, 10)
+2026-06-10 14:28:18,552 [INFO] Nulos por columna:
+id                               0
+promedio_notas                   0
+asistencia_porcentaje            0
+ingreso_familiar                 0
+beca                             0
+actividades_extracurriculares    0
+horas_tarea                      0
+materias_reprobadas              0
+apoyo_sociofamiliar              0
+abandono                         0
+2026-06-10 14:28:18,553 [INFO] Filas duplicadas: 0
+2026-06-10 14:28:18,554 [INFO] id (str) — eliminadas 0 filas nulas/inválidas
+2026-06-10 14:28:18,555 [INFO] promedio_notas (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:28:18,555 [INFO] asistencia_porcentaje (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:28:18,556 [INFO] ingreso_familiar (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:28:18,557 [INFO] beca (str) — imputadas 0 filas con la moda
+2026-06-10 14:28:18,557 [INFO] actividades_extracurriculares (numeric) — imputadas 0 filas con la moda
+2026-06-10 14:28:18,558 [INFO] horas_tarea (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:28:18,558 [INFO] materias_reprobadas (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:28:18,559 [INFO] apoyo_sociofamiliar (str) — imputadas 0 filas con la moda
+2026-06-10 14:28:18,560 [INFO] abandono (numeric) — eliminadas 0 filas nulas/inválidas
+2026-06-10 14:28:18,560 [INFO] duplicados — eliminadas 0 filas por clave(s) ['id']
+2026-06-10 14:28:18,560 [INFO] Shape final: (200, 10)
+2026-06-10 14:28:18,564 [INFO] Semántica 1 — promedio_notas fuera de rango: 0 registros
+2026-06-10 14:28:18,564 [INFO] Semántica 2 — asistencia_porcentaje fuera de rango: 0 registros
+2026-06-10 14:28:18,565 [INFO] Semántica 3 — ingreso_familiar negativo: 0 registros
+2026-06-10 14:28:18,566 [INFO] Semántica 4 — beca no reconocida: 0 registros
+2026-06-10 14:28:18,566 [INFO] Semántica 5 — actividades no reconocidas: 0 registros
+2026-06-10 14:28:18,567 [INFO] Semántica 6 — horas_tarea negativa: 0 registros
+2026-06-10 14:28:18,567 [INFO] Semántica 7 — materias_reprobadas negativa: 0 registros
+2026-06-10 14:28:18,568 [INFO] Semántica 8 — apoyo_sociofamiliar no reconocido: 0 registros
+2026-06-10 14:28:18,569 [INFO] Semántica 9 — abandono no reconocido: 0 registros
+2026-06-10 14:28:18,570 [INFO] Registros válidos:  200
+2026-06-10 14:28:18,570 [INFO] Registros erróneos: 0
+2026-06-10 14:28:18,571 [INFO] Válidos: 200 | Erróneos: 0
+2026-06-10 14:28:18,583 [INFO]   Variables predictoras: ['promedio_notas', 'asistencia_porcentaje', 'ingreso_familiar', 'beca', 'actividades_extracurriculares', 'horas_tarea', 'materias_reprobadas', 'apoyo_sociofamiliar_bajo', 'apoyo_sociofamiliar_medio']
+2026-06-10 14:28:18,601 [INFO] ======== PIPELINE FINALIZADO ========

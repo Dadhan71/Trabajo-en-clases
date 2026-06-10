@@ -1,0 +1,3 @@
+2026-06-10 13:59:44,891 [INFO] ======== INICIO DEL PIPELINE ========
+2026-06-10 13:59:44,891 [INFO] Ingesta iniciada — origen: data/raw/abandono_escolar_dataset.csv
+2026-06-10 13:59:44,893 [ERROR] Archivo no encontrado: data/raw/abandono_escolar_dataset.csv

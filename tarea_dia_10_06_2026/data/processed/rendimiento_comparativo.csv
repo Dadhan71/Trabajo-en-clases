@@ -1,0 +1,10 @@
+﻿Condición,Etapa,Tiempo (s),CPU (%),RAM inicio (MB),RAM fin (MB),Δ RAM (MB),Error
+Completo,Ingesta,0.0099,0.0,149.54,151.32,1.78,—
+Completo,Limpieza,0.0141,97.7,151.33,151.93,0.6,—
+Completo,Validación,0.0078,0.0,151.93,152.09,0.16,—
+Completo,Guardado,0.0047,0.0,152.09,152.2,0.11,—
+Completo,Modelado,0.0209,50.4,152.2,153.2,1.0,—
+50%,Limpieza,0.0098,0.0,153.21,153.22,0.01,—
+50%,Validación,0.0072,0.0,153.22,153.24,0.02,—
+50%,Guardado,0.0036,0.0,153.24,153.29,0.05,—
+50%,Modelado,0.0206,50.4,153.29,153.31,0.02,—

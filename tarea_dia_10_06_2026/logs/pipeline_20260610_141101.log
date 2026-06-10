@@ -1,0 +1,53 @@
+2026-06-10 14:11:01,895 [INFO] ======== INICIO DEL PIPELINE ========
+2026-06-10 14:11:01,896 [INFO] Ingesta iniciada — origen: c:/Users/VI-Alumno/Downloads/tareas/abandono_escolar_dataset.csv
+2026-06-10 14:11:01,900 [INFO] Respaldo guardado en: data/raw/abandono_escolar_backup.csv
+2026-06-10 14:11:01,903 [INFO] Filas cargadas: 400 | Columnas: ['id', 'promedio_notas', 'asistencia_porcentaje', 'ingreso_familiar', 'beca', 'actividades_extracurriculares', 'horas_tarea', 'materias_reprobadas', 'apoyo_sociofamiliar', 'abandono']
+2026-06-10 14:11:01,905 [INFO] Nulos por columna:
+id                               0
+promedio_notas                   0
+asistencia_porcentaje            0
+ingreso_familiar                 0
+beca                             0
+actividades_extracurriculares    0
+horas_tarea                      0
+materias_reprobadas              0
+apoyo_sociofamiliar              0
+abandono                         0
+2026-06-10 14:11:01,907 [INFO] Filas duplicadas: 0
+2026-06-10 14:11:01,908 [INFO] Shape inicial: (400, 10)
+2026-06-10 14:11:01,909 [INFO] Nulos por columna:
+id                               0
+promedio_notas                   0
+asistencia_porcentaje            0
+ingreso_familiar                 0
+beca                             0
+actividades_extracurriculares    0
+horas_tarea                      0
+materias_reprobadas              0
+apoyo_sociofamiliar              0
+abandono                         0
+2026-06-10 14:11:01,910 [INFO] Filas duplicadas: 0
+2026-06-10 14:11:01,911 [INFO] id (str) — eliminadas 0 filas nulas/inválidas
+2026-06-10 14:11:01,912 [INFO] promedio_notas (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:11:01,913 [INFO] asistencia_porcentaje (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:11:01,914 [INFO] ingreso_familiar (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:11:01,916 [INFO] beca (str) — imputadas 0 filas con la moda
+2026-06-10 14:11:01,917 [INFO] actividades_extracurriculares (str) — imputadas 0 filas con la moda
+2026-06-10 14:11:01,918 [INFO] horas_tarea (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:11:01,919 [INFO] materias_reprobadas (numeric) — imputadas 0 filas con la mediana
+2026-06-10 14:11:01,920 [INFO] apoyo_sociofamiliar (str) — imputadas 0 filas con la moda
+2026-06-10 14:11:01,923 [INFO] abandono (str) — eliminadas 0 filas nulas/inválidas
+2026-06-10 14:11:01,923 [INFO] duplicados — eliminadas 0 filas por clave(s) ['id']
+2026-06-10 14:11:01,923 [INFO] Shape final: (400, 10)
+2026-06-10 14:11:01,929 [INFO] Semántica 1 — promedio_notas fuera de rango: 0 registros
+2026-06-10 14:11:01,930 [INFO] Semántica 2 — asistencia_porcentaje fuera de rango: 0 registros
+2026-06-10 14:11:01,931 [INFO] Semántica 3 — ingreso_familiar negativo: 0 registros
+2026-06-10 14:11:01,932 [INFO] Semántica 4 — beca no reconocida: 0 registros
+2026-06-10 14:11:01,933 [INFO] Semántica 5 — actividades no reconocidas: 400 registros
+2026-06-10 14:11:01,933 [INFO] Semántica 6 — horas_tarea negativa: 0 registros
+2026-06-10 14:11:01,934 [INFO] Semántica 7 — materias_reprobadas negativa: 0 registros
+2026-06-10 14:11:01,935 [INFO] Semántica 8 — apoyo_sociofamiliar no reconocido: 0 registros
+2026-06-10 14:11:01,935 [INFO] Semántica 9 — abandono no reconocido: 400 registros
+2026-06-10 14:11:01,936 [INFO] Registros válidos:  0
+2026-06-10 14:11:01,937 [INFO] Registros erróneos: 400
+2026-06-10 14:11:01,947 [INFO] ======== PIPELINE FINALIZADO ========
